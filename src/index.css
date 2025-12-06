@@ -1,0 +1,132 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@400;500;600;700&display=swap');
+
+:root {
+  --font-heading: 'Outfit', sans-serif;
+  --font-body: 'Inter', sans-serif;
+
+  --color-primary: #1E1E1E;
+  /* Dark Charcoal */
+  --color-secondary: #0D1B39;
+  /* Deep Navy text for headings */
+  --color-accent: #E58411;
+  /* Warm Orange */
+  --color-accent-hover: #C76D05;
+  --color-background: #F7F7F7;
+  /* Light Beige/White */
+  --color-white: #FFFFFF;
+  --color-text-light: #8D8D8D;
+  /* Soft Gray */
+  --color-text-paragraph: #1E1E1E;
+  /* Slightly darker than light for readability */
+  --color-star: #F6B76F;
+  --color-glass: rgba(255, 255, 255, 0.15);
+  --color-glass-border: rgba(255, 255, 255, 0.4);
+
+  --spacing-container: 120px;
+  --spacing-section: 100px;
+
+  --radius-button: 40px;
+  --radius-card: 20px;
+
+  --shadow-light: 0px 4px 20px rgba(0, 0, 0, 0.05);
+  --shadow-hover: 0px 20px 40px rgba(0, 0, 0, 0.08);
+  /* Softer, larger shadow */
+
+  --transition-smooth: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-background);
+  color: var(--color-primary);
+  line-height: 1.8;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+  color: var(--color-secondary);
+  line-height: 1.25;
+  margin-bottom: 0.5em;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-family: var(--font-body);
+  /* Usually buttons use body font or heading, checking design mostly simple sans */
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: var(--transition-smooth);
+}
+
+ul {
+  list-style: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.container {
+  max-width: 1300px;
+  /* Slightly tighter than 1440 for better reading on large screens, or kept standard */
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.section-padding {
+  padding: var(--spacing-section) 0;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #aaa;
+}
+
+/* Animations Helper */
+.fade-up {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.fade-up.visible {
+  opacity: 1;
+  transform: translateY(0);
+}

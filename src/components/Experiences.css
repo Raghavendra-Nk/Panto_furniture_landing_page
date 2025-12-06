@@ -1,0 +1,93 @@
+.experiences-section {
+    display: flex;
+    align-items: center;
+    gap: 100px;
+}
+
+.experiences-image-wrapper {
+    flex: 1;
+    position: relative;
+}
+
+.experiences-image {
+    width: 100%;
+    border-radius: 20px;
+    box-shadow: 0px 30px 60px rgba(0, 0, 0, 0.15);
+    border: 12px solid var(--color-white);
+    position: relative;
+    z-index: 2;
+    transition: transform 0.5s ease;
+}
+
+.experiences-image-wrapper::before {
+    content: '';
+    position: absolute;
+    top: -20px;
+    left: -20px;
+    width: 100%;
+    height: 100%;
+    border: 2px solid #E0E0E0;
+    border-radius: 20px 20px 20px 100px;
+    z-index: 1;
+}
+
+.experiences-content {
+    flex: 0 0 450px;
+}
+
+.experiences-subtitle {
+    color: var(--color-accent);
+    text-transform: uppercase;
+    font-weight: 600;
+    letter-spacing: 2px;
+    font-size: 14px;
+    margin-bottom: 20px;
+    display: block;
+}
+
+.experiences-title {
+    font-size: 42px;
+    font-weight: 700;
+    line-height: 1.25;
+    margin-bottom: 24px;
+    color: var(--color-secondary);
+}
+
+.experiences-text {
+    color: var(--color-text-light);
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 32px;
+}
+
+.experiences-link {
+    color: var(--color-accent);
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 16px;
+    transition: gap 0.3s;
+}
+
+.experiences-link:hover {
+    gap: 18px;
+    color: var(--color-accent-hover);
+}
+
+@media (max-width: 992px) {
+    .experiences-section {
+        flex-direction: column-reverse;
+        gap: 60px;
+    }
+
+    .experiences-content {
+        flex: 0 0 auto;
+        width: 100%;
+        text-align: center;
+    }
+
+    .experiences-link {
+        justify-content: center;
+    }
+}

@@ -1,0 +1,117 @@
+.footer {
+    background-color: #F7F7F7;
+    padding-top: 100px;
+    padding-bottom: 50px;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 80px;
+    flex-wrap: wrap;
+    gap: 60px;
+}
+
+.footer-brand {
+    max-width: 320px;
+}
+
+.footer-logo {
+    font-family: var(--font-heading);
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 24px;
+    display: block;
+    letter-spacing: -0.5px;
+}
+
+.footer-desc {
+    color: var(--color-text-paragraph);
+    font-size: 15px;
+    line-height: 1.8;
+    font-weight: 400;
+}
+
+.footer-links-group {
+    display: flex;
+    gap: 100px;
+    flex-wrap: wrap;
+}
+
+.footer-column h4 {
+    font-size: 18px;
+    margin-bottom: 24px;
+    color: var(--color-accent);
+    font-weight: 600;
+}
+
+.footer-column ul li {
+    margin-bottom: 14px;
+}
+
+.footer-column ul li a {
+    color: var(--color-primary);
+    font-size: 15px;
+    transition: color 0.3s;
+    font-weight: 500;
+}
+
+.footer-column ul li a:hover {
+    color: var(--color-accent);
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 40px;
+    /* border-top: 1px solid #E0E0E0; -> Often cleaner without border in this style */
+    color: var(--color-text-light);
+    font-size: 14px;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.footer-bottom-links {
+    display: flex;
+    gap: 40px;
+}
+
+.footer-bottom-links a {
+    color: var(--color-text-light);
+    transition: color 0.3s;
+}
+
+.footer-bottom-links a:hover {
+    color: var(--color-primary);
+}
+
+@media (max-width: 992px) {
+    .footer-links-group {
+        gap: 50px;
+    }
+}
+
+@media (max-width: 768px) {
+    .footer-links-group {
+        flex-direction: column;
+        gap: 40px;
+        width: 100%;
+    }
+
+    .footer-top {
+        flex-direction: column;
+    }
+
+    .footer-bottom {
+        flex-direction: column-reverse;
+        /* Copyright at bottom mobile usually */
+        text-align: center;
+        gap: 30px;
+    }
+
+    .footer-bottom-links {
+        justify-content: center;
+        width: 100%;
+    }
+}
